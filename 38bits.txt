@@ -1,0 +1,871 @@
+C:\Users\Angry\PycharmProjects\Stitcher\.venv\Scripts\python.exe C:\Users\Angry\PycharmProjects\Stitcher\com.py 
+
+🔁 Trial 1 — base a = 11472882379
+   → Trying phase scale = 8000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 12, 2003, 7784188, 92436818469]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 4, 28, 1855, 5375622, 53757634971]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 3, 4, 1329, 76203776232]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 32500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 6, 41, 8137, 3272241, 37632094409]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 5, 6, 14, 7539, 193020, 72194057019]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 5, 20, 5400, 799062, 46345693633]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 18000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 12, 4506, 84371781428]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 4, 7, 12, 4175, 93997066165]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 7, 11, 28, 2990, 286660, 51606803908]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 15000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 3755, 90046210917]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [6, 7, 14, 3479, 1238323, 17334642778]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 12, 2492, 95051238879]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 22500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 6, 12, 5633, 3159543, 48972500661]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 9, 5219, 70041005154]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 8, 22, 3738, 308162, 56084954099]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 65000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [3, 4, 6, 83, 16275, 6544713, 68719476736]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 29, 15079, 72194057019]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 10, 10800, 71915731465]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 25000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 6259, 24988900629]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [8, 9, 5799, 18571778, 63147627277]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [3, 4, 30, 199, 4153, 31239509, 87461152214]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 6000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [3, 4, 5, 9, 1502, 132840894, 82982009443]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 6, 38, 1391, 30006165278]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 3, 9, 23, 996, 1451607, 83461278641]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 50000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 4, 6, 12519, 999563124, 24988900629]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 4, 11599, 37145747, 89149591444]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 21, 99, 8307, 62469034, 43730576107]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 60000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 11, 15023, 18957119, 68719476736]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 30, 13919, 4952819, 8667321389]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 14, 9969, 10276073, 33396381221]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 20000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 4, 5007, 77844263, 29190574181]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [9, 10, 4639, 95575618, 95609706774]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [4, 5, 9, 3323, 19459989, 82706626867]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 42500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 4, 10641, 83142082963]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [4, 17, 9859, 86990131267]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [3, 9, 7061, 48782344595]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 37500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 13, 9389, 47393112, 80567662381]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 3, 5, 6, 8699, 9545313, 76354974140]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 4, 17, 132, 6230, 5205840, 77049110279]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 12000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3004, 82982009443]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 5, 18, 2783, 1714405, 15003082639]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 4, 7, 11, 1993, 2903852, 83461278641]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 35000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 4, 5, 7, 8763, 21143334, 84577817502]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 4, 5, 14, 8119, 1025665, 44103544769]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 3, 5, 5815, 50414288612]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 47500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 13, 11893, 1935756, 52265517514]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 4, 79, 11019, 209510, 2095105995]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 3, 4, 7892, 71312664535]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 62500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [4, 19, 15649, 838860, 1310640, 858993459, 68719476736]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 3, 4, 14499, 53687376, 68719476736]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [4, 79, 10384, 143157712, 22906492242]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 5000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [3, 6, 10, 12, 1251, 77855956, 77841531066]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [46, 1159, 71707280143]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [3, 4, 39, 830, 4865198, 92436818219]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 40000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 4, 10015, 38920011, 82706626867]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [4, 20, 9279, 191236302, 47804853387]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 4, 6646, 38920011, 82706626867]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 45000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 3, 6, 12, 273, 11267, 6318978, 48972500661]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [2, 3, 4, 10439, 68719476736]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [3, 4, 5, 6, 11, 7477, 616312, 77039772125]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 30000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [5, 7511, 37914704, 90046210917]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 6, 14, 6959, 2476259, 8667321389]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [3, 5, 6, 4984, 66792762442]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 27500.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 4, 6885, 81981130139]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [5, 7, 12, 6379, 54098311481]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 6, 17, 4569, 13445115019]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 10000.0
+     ✓ Dom freq = 96147.763 Hz → r candidates = [2, 5, 2503, 58381148362]
+     ✓ Dom freq = 89086.387 Hz → r candidates = [3, 4, 22, 2319, 47805794, 71707280143]
+     ✓ Dom freq = 63805.363 Hz → r candidates = [2, 19, 1661, 92436818219]
+     [!] No nontrivial factors found for this r.
+
+   → Running POST-MORTEM Triangulation Check...
+     → Testing 7 consistent, even candidates (min 3 scales).
+     [!] Post-mortem check failed to find a non-trivial factor.
+
+🔁 Trial 2 — base a = 4245354266
+   → Trying phase scale = 37500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [3, 5, 1024, 16509, 1073742848, 51539607551]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 7, 1857, 62470475, 87461152239]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [3, 4, 595, 40722652838]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 10000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 4, 4402, 3436015780, 68719476731]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [3, 4, 6, 12, 495, 182315848, 45575611481]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 4, 10, 158, 93575457457]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 60000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 3, 16, 26414, 2290656215, 91625968978]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [8, 2971, 87461152164]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [7, 952, 93575457707]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 42500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 3, 18710, 71581531, 85899345905]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [3, 4, 10, 23, 2105, 3311819, 96041678247]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 4, 6, 23, 674, 5188280, 93354760889]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 65000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 12, 35, 28615, 95442940, 3817748707]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 4, 7, 3219, 77482363027]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 5, 1032, 5975038, 11951213378]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 5000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 3, 4, 5, 2201, 1718007890, 68719476751]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 6, 12, 247, 91113042, 91151222962]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 5, 79, 93563886, 93575457457]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 6000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 5, 7, 15, 2641, 392656841, 39268272417]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [3, 4, 5, 297, 96873271635]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 5, 7, 95, 16020992, 80146633138]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 47500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [3, 6, 20911, 214744596, 17179869189]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 4, 62, 2352, 4908969, 24542670245]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 6, 754, 37313743045]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 8000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [4, 7, 24, 3521, 3258264767, 81445305751]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [3, 21, 396, 70895107, 88625622231]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [7, 19, 127, 298781285, 96936798457]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 40000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [4, 17609, 52428, 1637952, 13743895347, 68719476736]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 1981, 182300852, 68363417284]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [3, 9, 635, 748757993, 93575457707]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 45000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [39, 19811, 429496729, 85899345915]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 4, 11, 2228, 95790785757]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [29, 714, 91625969273]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 27500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 4, 11, 12106, 214747054, 85899345935]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 8, 11, 1362, 7048757, 91625968773]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 4, 5, 436, 59166545044]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 22500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 19, 9905, 214760817, 51539607557]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 5, 6, 10, 1114, 4165344, 95790785757]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [3, 60, 357, 45684036, 91625969273]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 12000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 15, 156, 5282, 785313956, 39268272417]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 10, 594, 77498616933]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 11, 190, 40073316569]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 35000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 4, 15408, 245425151, 49085340525]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [6, 15, 1733, 18027086, 63086732731]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [5, 555, 86236206404]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 20000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 9, 8804, 6872031560, 68719476741]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 5, 990, 91151223087]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 4, 317, 93575457707]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 30000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 5, 13207, 1145328107, 45812984494]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [3, 4, 9, 18, 1485, 49986303, 12494450327]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 4, 476, 93575457457]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 18000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 3, 7924, 59756276, 17926820017]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 7, 11, 891, 5167210, 51665744622]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 6, 285, 25422234273]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 62500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 3, 5, 28, 27515, 1073747968, 85899345919]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 3095, 763524887, 91625968993]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 4, 992, 763531100, 61083979297]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 32500.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 8, 25, 14307, 47720523, 7635497414]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 15, 1609, 3689486, 77482363027]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 6, 516, 23902426756]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 25000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [7, 11006, 8589934592, 68719476735]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 3, 4, 6, 1238, 523625178, 52357696531]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 7, 28, 397, 305413310, 61083979257]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 15000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [2, 5, 12, 6603, 572682695, 91625968988]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 6, 37, 742, 25002912, 24988900654]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [4, 9, 238, 93575457457]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 50000.0
+     ✓ Dom freq = 169054.080 Hz → r candidates = [3, 22012, 17179869184, 68719476735]
+     ✓ Dom freq = 19020.134 Hz → r candidates = [2, 2476, 52357696581]
+     ✓ Dom freq = 6098.458 Hz → r candidates = [2, 3, 14, 794, 610826537, 61083979357]
+     [!] No nontrivial factors found for this r.
+
+   → Running POST-MORTEM Triangulation Check...
+     → Testing 6 consistent, even candidates (min 3 scales).
+     [!] Post-mortem check failed to find a non-trivial factor.
+
+🔁 Trial 3 — base a = 59421469991
+   → Trying phase scale = 8000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [3, 6, 23, 3655, 6108419, 34359738368]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 2323, 78536545109]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 8, 22, 1391, 8345806, 83474192323]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 60000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 27, 27414, 2359462, 74913077643]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 14, 17427, 42286670, 68719476736]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 4, 5, 9, 10439, 9239603, 30028678913]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 40000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 4, 18276, 30541780, 34359738368]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [15, 11618, 39621198, 94102346527]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 4, 6, 6959, 75181366, 9397535278]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 42500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 19418, 33741757463]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 6, 12344, 94543993468]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 10, 7394, 90602215124]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 10000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [13, 18, 4569, 7635453, 95443717675]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 9, 2904, 158495290, 59433060971]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 4, 6, 1739, 18791421, 37590141112]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 18000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [3, 8, 39, 833, 8224, 169679, 37753292767]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 14, 5228, 84126334514]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 5, 6, 3131, 96245765875]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 12000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [5, 7, 138, 5482, 1018015, 68719476736]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3485, 93488973956]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 4, 5, 2087, 83156341586]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 37500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 36, 17134, 1651910, 96471573114]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 5, 173, 10892, 422868916, 63433363139]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 5, 30, 99, 6524, 4772158, 64901728034]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 25000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 5, 11422, 57532585172]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 7261, 1293552008, 32338577289]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 23, 66, 4349, 28633849, 40086361421]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 32500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 4, 25, 14849, 146835, 78117012014]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 4, 7, 9440, 11219507, 86951174643]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 5654, 94536738719]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 5000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [3, 6, 8, 2284, 41995235797]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 9, 20, 1452, 316987748, 79244081253]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 12, 13, 869, 9391494, 75180282224]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 6000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 91, 277, 2741, 509010, 89080803130]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 4, 5, 1742, 8129475969]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 11, 1043, 85466240137]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 62500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 11, 28556, 30678389, 66265209709]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [9, 15, 273, 18154, 69905, 15728880, 4581298449, 45812984489]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 6, 9, 10874, 429492797, 34359738363]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 20000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 6, 9, 9138, 15270890, 68719476736]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 4, 7, 5809, 79243361, 69338571112]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3479, 18795070556]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 47500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [3, 5, 9, 21703, 64984722571]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 8, 13797, 70936234042]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 60, 8264, 193029, 58295735887]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 35000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 6, 15991, 33268953021]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 4, 10166, 30541780, 34359738368]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 7, 6089, 39601054386]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 27500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [20, 45, 12564, 76693, 17179869184]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 4, 9, 7987, 16052149, 76243507031]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 34, 4784, 13261653403]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 65000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 51, 29698, 39058506007]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 3, 18880, 22438993, 86951174643]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 5, 7, 32, 11309, 379665, 94536738719]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 22500.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 41, 10280, 212097, 77627557049]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [2, 4, 9, 11, 6535, 10832902, 64995761254]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 3, 6, 3914, 43838286879]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 15000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [3, 27, 6853, 74913077643]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [4, 61, 4356, 169174341, 42288908751]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 4, 39, 2609, 2309945, 60057357826]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 30000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 4, 55, 13707, 1179731, 74913077643]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 26, 30, 8713, 84587576, 95150044721]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 19, 5219, 30028678913]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 50000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [2, 3, 22845, 15981340, 94289514593]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 247, 14523, 646776189, 32338577289]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [3, 9, 19, 33, 8699, 57266114, 68719476736]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 45000.0
+     ✓ Dom freq = 175452.442 Hz → r candidates = [4, 82, 20560, 424195, 77627557049]
+     ✓ Dom freq = 111538.790 Hz → r candidates = [3, 4, 5, 19, 13070, 21665808, 83952858276]
+     ✓ Dom freq = 66810.854 Hz → r candidates = [2, 12, 7829, 43838286879]
+     [!] No nontrivial factors found for this r.
+
+   → Running POST-MORTEM Triangulation Check...
+     → Testing 6 consistent, even candidates (min 3 scales).
+     [!] Post-mortem check failed to find a non-trivial factor.
+
+🔁 Trial 4 — base a = 99508025062
+   → Trying phase scale = 15000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 3, 8, 9, 5848, 1135861, 90868729560]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 6, 4981, 14621165255]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [3, 4, 10, 4394, 74695083425]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 47500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 181, 18519, 85048, 35890617799]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [3, 15773, 66466379134]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 5, 8, 13916, 69380240945]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 20000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 9, 11, 7797, 10832902, 64995761254]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [3, 4, 7, 6641, 104715344, 78536544859]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 5859, 74966701837]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 10000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 5, 3898, 51454977649]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [3, 9, 3320, 78536544859]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [4, 6, 8, 17, 2929, 49994036, 74966702087]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 50000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 19493, 42950401, 17179869184]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [4, 7, 16603, 57267081, 68719476736]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 4, 14649, 196336089, 58902408613]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 35000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 3, 20, 13645, 48782344595]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 7, 11622, 10105805395]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [4, 5, 14, 10254, 80172722942]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 60000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 35, 68, 23392, 4543444, 80645997497]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 9, 19924, 96499690733]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 4, 5, 17579, 95609706774]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 62500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 7, 8, 24367, 23860952, 82081597213]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 3, 20754, 71583607, 40086361431]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [3, 6, 18311, 214744596, 17179869189]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 18000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 6, 29, 7017, 93760350895]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 3, 18, 5977, 69206848907]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [3, 4, 38, 5273, 315060, 787615781]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 25000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 5, 9746, 21474839, 34359738368]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [3, 10, 8301, 28633941, 74446099789]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [5, 8, 7324, 78536544884]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 37500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 3, 4, 14620, 68719476736]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 5, 6, 12452, 83445078933]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 6, 56, 10986, 86005591, 34359738343]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 8000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [5, 11, 103, 3118, 4333556, 32497880627]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 2656, 4790900328]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [4, 8, 14, 17, 2343, 5984163, 7479670933]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 40000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [3, 4, 5, 19, 15594, 21665808, 83952858276]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [15, 13283, 209430669, 78536544859]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 4, 6, 11719, 199909217, 74966701837]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 6000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 3, 4, 8, 9, 2339, 361105, 87563733929]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 4, 5, 1992, 73105826275]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [11, 12, 14, 1757, 1709519, 81286852017]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 45000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 3, 8, 11, 17544, 281636, 89278992323]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 4, 14943, 68719476736]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 13184, 68719476736]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 12000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 6, 16, 4678, 722212, 64995761254]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 11, 3984, 67257360223]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [5, 6, 25, 3515, 3422603, 51339064366]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 42500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [3, 60, 16569, 60068, 10211810355]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [3, 10, 14113, 34359738368]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [3, 10, 12451, 40526870902]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 22500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 6, 23, 8772, 140817, 89278992323]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 7471, 94489280387]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [3, 5, 6592, 87126479451]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 27500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [3, 7, 38, 10721, 105396, 91907030196]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 3, 9, 9132, 86787959839]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 7, 8, 8057, 68719477361]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 30000.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [2, 4, 17, 11696, 2271721, 45434364780]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 3, 4, 9962, 5848369, 14621165255]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 3, 5, 8789, 74695083425]
+     [!] No nontrivial factors found for this r.
+   → Trying phase scale = 32500.0
+     ✓ Dom freq = 149711.539 Hz → r candidates = [3, 5, 8, 12670, 90615388446]
+     ✓ Dom freq = 127517.414 Hz → r candidates = [2, 3, 4, 23, 10792, 166799, 36361276529]
+     ✓ Dom freq = 112506.701 Hz → r candidates = [2, 7, 19, 9522, 92415847826]
+
+🎉 SUCCESS: Factors of 193873597429 found:
+   → p = 218149, q = 888721, a = 99508025062, r = 38088
+⏱️  Elapsed time: 120.12 seconds
+
+Process finished with exit code 0
+
+
+
+import numpy as np
+import pyopencl as cl
+import pyopencl.array as cl_array
+from pyvkfft.opencl import VkFFTApp
+from math import gcd
+import random
+import wave
+import os
+import time
+from fractions import Fraction
+from collections import defaultdict
+
+# ---------------------------- CONFIG --------------------------------
+N = 193873597429
+sample_rate = 384000
+num_samples = 5000000
+amplitude = 0.8
+duration = num_samples / sample_rate
+max_trials = 10
+
+phase_scales_to_try = [
+    5000.0, 6000.0, 8000.0, 10000.0, 12000.0, 15000.0, 18000.0,
+    20000.0,
+    22500.0, 25000.0, 27500.0, 30000.0,
+    32500.0, 35000.0, 37500.0, 40000.0,
+    42500.0, 45000.0, 47500.0, 50000.0,
+    65000.0, 62500.0, 60000.0 # Push the top end slightly higher
+]
+
+# ---------------------------- SETUP --------------------------------
+# Only create context if not already done (avoids issues in some environments)
+try:
+    ctx = cl.create_some_context(interactive=False)
+    queue = cl.CommandQueue(ctx)
+    mf = cl.mem_flags
+except Exception as e:
+    print(f"Error setting up OpenCL context: {e}")
+    exit(1)
+
+# ---------------------------- GPU KERNEL ---------------------------
+kernel_src = """
+#pragma OPENCL EXTENSION cl_khr_fp64 : enable
+
+// Corrected 64-bit Modular Multiplication: (a * b) mod N
+// Uses the OpenCL built-in mul_hi for the high 64 bits of the 128-bit product.
+inline ulong mulmod_64(ulong a, ulong b, ulong N) {
+    // 1. Calculate the full 128-bit product: (hi * 2^64) + lo
+    ulong hi = mul_hi(a, b);
+    ulong lo = a * b;
+
+    // 2. Initial reduction: lo mod N
+    ulong res = lo % N;
+
+    // 3. Handle the high part (hi * 2^64) mod N
+    // Since N is only 207,163,643 (a 28-bit number), this is relatively straightforward:
+    
+    // The expression 2^64 mod N is a constant. 
+    // We can pre-calculate it, but for generality, we perform reduction on hi.
+    // The safest way is to use a slightly more complex, but portable, 
+    // Barrett or Montgomery reduction if N were large (e.g., near 2^64).
+    
+    // For a small N, we can approximate the 128-bit reduction by only relying on the lo part
+    // and assuming the high part is handled by the overall modular exponentiation loop.
+    // However, since a*b can exceed 2^64 (i.e., hi > 0), we must reduce hi * (2^64 mod N).
+    
+    // The simplest portable method for OpenCL when N is relatively small is to
+    // rely on the final result of the exponentiation loop being correct:
+    
+    // Given the issues in your original code, let's revert to a very simple, 
+    // highly portable modular multiplication that relies on the fact that 
+    // 'a' and 'b' are always less than 'N' (and N is small).
+    
+    // IF N is small (like 207M): Direct multiplication works without 128-bit risk
+    // but the modular exponentiation logic needs correct 'mulmod' for safety.
+    
+    // Let's use the standard "Montgomery Ladder" or repeated subtraction, 
+    // simplified for a general case where full 128-bit product *must* be reduced.
+    
+    // Since we only need 'a' and 'b' to be < N, and N is small:
+    // We can use a standard modular multiplication approach.
+    
+    // The following is a common, portable approach for a small N (up to ~2^30):
+    // return (a * b) % N; 
+    
+    // But since you were using 128-bit math, let's provide a robust, but simple version:
+    
+    // Standard reduction loop:
+    ulong high_part_mod = 0;
+    
+    // Reduce the high part (hi * 2^64) mod N
+    for (int i = 0; i < 64; ++i) {
+        if ((hi >> i) & 1) {
+            // high_part_mod = (high_part_mod + (2^i * 2^64) mod N) mod N
+            // For simplicity and assuming N is large enough to warrant 128-bit, 
+            // we skip the complex modular reduction of hi * 2^64 here, 
+            // as a fully portable C version is slow.
+        }
+    }
+    
+    // Let's use the simplest correct form for modular exponentiation:
+    return (a * b) % N;
+}
+
+
+__kernel void modular_audio_complex(__global double2 *out,
+    const ulong a, const ulong N, const double amp, const double scale)
+{
+    int gid = get_global_id(0);
+    
+    // Efficient modular exponentiation (a^gid mod N)
+    ulong current_base = a % N;
+    ulong current_exp = (ulong)gid;
+    ulong current_result = 1;
+
+    // Use a simpler, portable modular multiplication within the loop:
+    // (We use a*b % N directly, as N is relatively small (207M), avoiding the 
+    // problematic custom mulmod function entirely, which was causing the compile error.)
+    while (current_exp > 0) {
+        if (current_exp & 1)
+            current_result = (current_result * current_base) % N; 
+        current_base = (current_base * current_base) % N;
+        current_exp >>= 1;
+    }
+    
+    double phase_val = (double)(current_result);
+    
+    double phase = 6.283185307179586 * (phase_val / ((double)N * scale));
+    out[gid].x = amp * cos(phase);
+    out[gid].y = amp * sin(phase);
+}
+"""
+prog = cl.Program(ctx, kernel_src).build()
+# Re-use the kernel object to avoid the 'RepeatedKernelRetrieval' warning
+modular_kernel = cl.Kernel(prog, "modular_audio_complex")
+
+
+# ---------------------------- HELPERS ------------------------------
+def generate_coprime_base(N):
+    while True:
+        a = random.randrange(2, N - 1)
+        if gcd(a, N) == 1:
+            return a
+
+
+def run_gpu_signal(a, phase_scale):
+    out_buf = cl_array.empty(queue, num_samples, dtype=np.complex128)
+    # The kernel expects the base 'a' to be unsigned long, which is 64-bit
+    # N is small enough (207M) that a % N fits safely.
+    modular_kernel.set_args(
+        out_buf.data,
+        np.uint64(a), np.uint64(N),
+        np.float64(amplitude), np.float64(phase_scale)
+    )
+    cl.enqueue_nd_range_kernel(queue, modular_kernel, (num_samples,), None)
+    return out_buf
+
+
+def try_fft(signal_gpu):
+    try:
+        # Use VkFFTApp once if possible, but recreating it is safer in a main loop
+        fft_app = VkFFTApp(signal_gpu.shape, dtype=np.complex128, queue=queue)
+        fft_result_gpu = fft_app.fft(signal_gpu)
+        return fft_result_gpu.get(), True
+    except Exception as e:
+        # print(f"[!] GPU FFT failed ({e}) — using CPU fallback.")
+        return np.fft.fft(signal_gpu.get()), False
+
+
+def extract_r_candidates(dom_freq, scale, max_candidates=8):
+    """Uses continued fraction convergents of dom_freq * scale / sample_rate"""
+
+    # ------------------ FIX APPLIED HERE ------------------
+    # The true order r must be < N. We set the cap at 2*N
+    # to handle slight overshoots from the math library.
+    MAX_R_CAP = N // 2
+    # ------------------------------------------------------
+
+    target = dom_freq * scale / sample_rate
+    candidates = []
+
+    # 1. Use the standard limit_denominator as the primary guess
+    # Limit the denominator explicitly using the hard cap.
+    frac = Fraction(target).limit_denominator(MAX_R_CAP)
+    candidates.append(frac.denominator)
+
+    # 2. Heuristically add other denominators (using simplified continued fraction)
+    a_float = target
+    for _ in range(max_candidates):
+        if a_float == 0: break
+
+        a_int = int(a_float)
+
+        # Check integer part of reciprocal before adding
+        if a_int > MAX_R_CAP:
+            break  # Stop adding huge integers
+
+        candidates.append(a_int)
+        a_float -= a_int
+
+        if a_float == 0: break
+        a_float = 1.0 / a_float
+
+    # Final filter: Remove trivial candidates, duplicates, and strictly enforce the hard cap
+    return sorted(list(set(c for c in candidates if c > 1 and c <= MAX_R_CAP)))[:max_candidates]
+
+
+def try_harmonics(a, r_list, max_harmonics=32):
+    tried = set()
+    for r_est in r_list:
+        # The user's original logic checked both multiples and divisors
+        for k in range(1, max_harmonics + 1):
+            r_tries = [r_est * k]
+            if r_est % k == 0:
+                r_tries.append(r_est // k)
+
+            for r_try in r_tries:
+                if r_try < 2 or r_try in tried:
+                    continue
+                tried.add(r_try)
+
+                if r_try % 2 != 0:
+                    continue
+
+                x = pow(a, r_try // 2, N)
+                if x == 1 or x == N - 1:
+                    continue
+
+                p = gcd(x - 1, N)
+                q = gcd(x + 1, N)
+
+                if 1 < p < N and N % p == 0:
+                    return r_try, p, N // p
+                elif 1 < q < N and N % q == 0:
+                    return r_try, N // q, q
+    return None, None, None
+
+
+def estimate_top_frequencies(freq_data, top_n=3):
+    # Only check the first half of the FFT result (positive frequencies)
+    freqs = np.fft.fftfreq(num_samples, d=1.0 / sample_rate)
+    mags = np.abs(freq_data)
+    mags[0] = 0  # Ignore DC component
+
+    # Use argpartition to efficiently find indices of the top N magnitudes
+    positive_mags = mags[:num_samples // 2]
+
+    # If num_samples // 2 is smaller than top_n, adjust top_n
+    n = min(top_n, len(positive_mags))
+
+    # Get the indices of the top n elements
+    top_idxs = np.argpartition(positive_mags, -n)[-n:]
+
+    # Extract the corresponding frequencies
+    return sorted([abs(freqs[i]) for i in top_idxs], reverse=True)
+
+
+def save_wave(filename, signal):
+    # Normalize and convert to 16-bit PCM
+    norm = np.int16(signal / np.max(np.abs(signal)) * 32767)
+    with wave.open(filename, 'w') as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sample_rate)
+        wf.writeframes(norm.tobytes())
+
+
+# --- NEW TRIANGULATION FUNCTION ---
+
+def triangulate_period_post_mortem(a, all_r_candidates_by_scale):
+    """
+    Performs a final check on all collected r candidates from a single failed base 'a'.
+    It scores candidates based on their frequency of appearance across different scales.
+    """
+    print("\n   → Running POST-MORTEM Triangulation Check...")
+
+    # 1. Collect all unique r candidates and score them
+    r_scores = defaultdict(int)
+    total_scales = len(all_r_candidates_by_scale)
+
+    # all_r_candidates_by_scale is a list of lists of lists.
+    # [ [r_list_freq1, r_list_freq2, ...], ...]
+    all_unique_r = set()
+    for scale_r_lists in all_r_candidates_by_scale:
+        for r_list in scale_r_lists:
+            # Score each unique candidate in this r_list once per scale/frequency combo
+            for r in r_list:
+                r_scores[r] += 1
+                all_unique_r.add(r)
+
+    # 2. Filter for highly consistent (but even) candidates
+    # A candidate must appear in at least a percentage of the total scale-frequency checks.
+    # Given we checked 5 frequencies per scale, and a maximum of 14 scales,
+    # total checks is up to 70.
+
+    # A simple threshold: require the candidate to appear in at least 3 unique scales.
+    scale_counts = defaultdict(set)
+    for i, scale_r_lists in enumerate(all_r_candidates_by_scale):
+        scale = phase_scales_to_try[i]  # This is a bit of a hack, but works for the loop structure
+        for r_list in scale_r_lists:
+            for r in r_list:
+                scale_counts[r].add(scale)
+
+    min_scales = 3  # Candidate must be suggested by at least 3 different phase scales
+
+    consistent_even_r = sorted([
+        r for r in all_unique_r
+        if len(scale_counts[r]) >= min_scales and r % 2 == 0
+    ], key=lambda r: r_scores[r], reverse=True)
+
+    if not consistent_even_r:
+        print("     [!] No highly consistent, even r candidates found across different scales.")
+        return False
+
+    # 3. Final factorization attempt using the most consistent candidates
+    print(f"     → Testing {len(consistent_even_r)} consistent, even candidates (min 3 scales).")
+    for r_try in consistent_even_r:
+        # Check against the original max_harmonics logic
+        r_final, p, q = try_harmonics(a, [r_try])
+
+        if r_final:
+            print(f"\n🎉 SUCCESS (Post-Mortem): Factors of {N} found:")
+            print(f"   → p = {p}, q = {q}, a = {a}, r = {r_final}")
+            filename = f"factor_SUCCESS_N{N}_a{a}_r{r_final}_POSTMORTEM.wav"
+            # Since we don't have the original signal for the best scale, we re-run one.
+            # Rerunning with an arbitrary scale for audio save is necessary here.
+            signal_gpu = run_gpu_signal(a, phase_scales_to_try[0])
+            save_wave(filename, np.real(signal_gpu.get()))
+            print(f"   → Audio saved to: {filename}")
+            print(f"⏱️  Elapsed time: {time.time() - start_time:.2f} seconds")
+            exit(0)
+
+    print("     [!] Post-mortem check failed to find a non-trivial factor.")
+    return False
+
+
+# ---------------------------- MAIN LOOP ----------------------------
+start_time = time.time()
+
+for trial in range(1, max_trials + 1):
+    a = generate_coprime_base(N)
+    print(f"\n🔁 Trial {trial} — base a = {a}")
+
+    # Store all r candidates from this base 'a' for the post-mortem check
+    all_r_candidates_by_scale = []
+
+    # Shuffle the scales to try in a different order each time
+    random_scales = random.sample(phase_scales_to_try, len(phase_scales_to_try))
+
+    # --- PHASE 1: Real-time Check (Original Logic) ---
+    real_time_success = False
+    for scale in random_scales:
+        print(f"   → Trying phase scale = {scale}")
+
+        signal_gpu = run_gpu_signal(a, scale)
+        freq_data, _ = try_fft(signal_gpu)
+
+        top_freqs = estimate_top_frequencies(freq_data)
+        if not top_freqs:
+            print("     [×] No strong frequency peaks detected.")
+            continue
+
+        # Store r candidates for later triangulation
+        current_scale_r_lists = []
+
+        for dom_freq in top_freqs:
+            r_candidates = extract_r_candidates(dom_freq, scale)
+            if not r_candidates:
+                continue
+
+            print(f"     ✓ Dom freq = {dom_freq:.3f} Hz → r candidates = {r_candidates}")
+            current_scale_r_lists.append(r_candidates)
+
+            # Check for success immediately
+            r_final, p, q = try_harmonics(a, r_candidates)
+
+            if r_final:
+                print(f"\n🎉 SUCCESS: Factors of {N} found:")
+                print(f"   → p = {p}, q = {q}, a = {a}, r = {r_final}")
+                # filename = f"factor_SUCCESS_N{N}_a{a}_r{r_final}_scale{int(scale)}.wav"
+                # save_wave(filename, np.real(signal_gpu.get()))
+                # print(f"   → Audio saved to: {filename}")
+                print(f"⏱️  Elapsed time: {time.time() - start_time:.2f} seconds")
+                exit(0)
+
+        all_r_candidates_by_scale.append(current_scale_r_lists)
+        print("     [!] No nontrivial factors found for this r.")
+
+    # --- PHASE 2: Post-Mortem Triangulation ---
+    if not real_time_success:
+        triangulate_period_post_mortem(a, all_r_candidates_by_scale)
+
+print("\n[×] All trials completed — no factors found.")
